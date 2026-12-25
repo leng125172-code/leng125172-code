@@ -2,29 +2,27 @@
 
 # Hi, I'm Miracle 👋
 
-专注 **.NET / Vue 应用开发、工业视觉与容器化工具**，探索 AI 辅助开发，把想法做成实用项目。
+我用 **C# / .NET** 开发工业桌面应用，用 **Vue 3** 搭建工作站管理界面，也用 **OpenCV** 做图像测量和缺陷检测。
 
-📝 **[技术博客 · Miracle 的技术手记](https://leng125172-code.github.io/)**
+最近在研究工程图自动标注。拿一块带孔板来说，我想让程序生成视图、标出长宽和孔径，再由工程师复核尺寸和排版。
 
-### 🛠️ 技术与方向
+### 🛠️ 工业软件与工程自动化
 
-- **应用开发**：C# / .NET · Vue 3 · JavaScript · Python
-- **工业视觉**：OpenCV · 图像采集与处理 · 测量与缺陷检测 · 结构光与点云
-- **基础设施**：Linux · 容器化部署 · 数据库 · 统一身份认证
-- **开发实践**：用 AI 辅助实现与验证，关注工具的实际可用性
-
-### 🚀 公开项目
-
-| 项目 | 简介 |
+| 项目 | 在做什么 |
 | --- | --- |
-| [Whale Deck](https://github.com/leng125172-code/whale-deck) | 基于 .NET 与 Vue 的工作站协同管理平台，涵盖统一认证、容器管理与仪表盘。 |
-| [Aurora Application](https://github.com/leng125172-code/Aurora-Application) | 基于 OpenCV 的工业视觉与三维结构光项目，探索图像处理、检测与点云生成。 |
-| [Database Platform](https://github.com/leng125172-code/database-platform) | 工作站上的容器化数据库与身份基础设施。 |
-| [Wallhaven Python](https://github.com/leng125172-code/wallhaven-python) | 面向 Linux 的壁纸下载工具，包含中文界面、图像去重与定时任务。 |
+| [WinUI.DFUI](https://github.com/leng125172-code/WinUI_DFUI) | 为工业桌面应用提供 WinUI 3 控件和基于 .NET IHost 的应用框架。 |
+| [SOLIDWORKS 工程图自动化](https://github.com/leng125172-code/solidworks-plugin) | 目前处于离线验证阶段，围绕 SOLIDWORKS 2021 测试视图生成、尺寸标注和位置调整。 |
+| [Aurora Application](https://github.com/leng125172-code/Aurora-Application) | 用 OpenCV 处理相机图像、测量尺寸和检测缺陷，同时探索用结构光生成三维点云。 |
 
-### 🌱 正在探索
+### 🐳 工作站与日常工具
 
-让应用、视觉算法与基础设施协同工作，也让日常开发少一些重复劳动。
+- **[Whale Deck](https://github.com/leng125172-code/whale-deck)** · 用 .NET 10 和 Vue 3 把用户同步、容器管理和工作站仪表盘放在同一个界面里。
+- **[Database Platform](https://github.com/leng125172-code/database-platform)** · 在工作站上用容器部署数据库和 Authentik 身份服务，分开存放运行数据与备份。
+- **[Wallhaven Python](https://github.com/leng125172-code/wallhaven-python)** · 在 Linux 上定时下载壁纸，用 OpenCV 筛掉重复图片，并限制本地存储用量。
+
+### 📝 [Miracle 的技术手记](https://leng125172-code.github.io/)
+
+[这个博客如何运行：Hexo、Stellar 与自动发布](https://leng125172-code.github.io/posts/hexo-blog-workflow/)
 
 ---
 
